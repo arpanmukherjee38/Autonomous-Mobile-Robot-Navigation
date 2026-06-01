@@ -1,0 +1,24 @@
+# Generated files and build artifacts
+build/
+install/
+log/
+devel/
+
+# Temporary files
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ROS
+*.dcps*
+roslib_comm/
+
+# RViz
+.rviz.backup
